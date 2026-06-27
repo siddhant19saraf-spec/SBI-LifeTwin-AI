@@ -6,7 +6,7 @@ import { Download, GitFork, Globe, Mail } from "lucide-react";
 
 const LIVE_URL = "https://sbi-lifetwin.vercel.app";
 const GITHUB_URL = "https://github.com/siddhant19saraf-spec/SBI-LifeTwin-AI";
-const CONTACT_EMAIL = "lifetwin@sbi.co.in";
+const CONTACT_EMAIL = "siddhant.saraf@jnect.ac.in";
 
 export default function QRCodeDisplay() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
