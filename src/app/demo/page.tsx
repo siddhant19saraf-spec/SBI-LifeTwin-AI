@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import Footer from "@/components/Footer";
 import SecurityBadges from "@/components/SecurityBadges";
+import QRCodeDisplay from "@/components/QRCode";
 import { demoSteps } from "@/lib/mock-data";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
@@ -976,6 +977,12 @@ export default function DemoPage() {
           )}
         </div>
       </div>
+
+      <section className="py-16 bg-gradient-to-b from-white to-gray-50 dark:from-background dark:to-black/50">
+        <div className="max-w-4xl mx-auto px-4">
+          <QRCodeDisplay />
+        </div>
+      </section>
 
       <Footer />
 

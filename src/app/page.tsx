@@ -18,6 +18,7 @@ import SectionHeading from "@/components/SectionHeading";
 import StatsCard from "@/components/StatsCard";
 import DemoBanner from "@/components/DemoBanner";
 import AIChatAssistant from "@/components/AIChatAssistant";
+import QRCodeDisplay from "@/components/QRCode";
 import { mockKPIs, mockDashboardMetrics, mockRecommendations, demoSteps } from "@/lib/mock-data";
 
 const kpiIconMap: Record<string, LucideIcon> = {
@@ -520,6 +521,20 @@ export default function Home() {
           </div>
         </section>
       </main>
+
+      <section className="py-20 bg-gradient-to-b from-white to-gray-50 dark:from-background dark:to-black/50">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-bold text-navy dark:text-white mb-4">
+              Share the Experience
+            </h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Scan the QR code to explore SBI LifeTwin AI on your mobile device
+            </p>
+          </div>
+          <QRCodeDisplay />
+        </div>
+      </section>
 
       <Footer />
       <AIChatAssistant />
